@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    display: block;
+}
+
+.card {
+    position: relative; /* the pinboard */
+}
+
+.badge {
+    position: absolute; /* the sticker */
+    top: 10px;
+    right: 10px;        /* pinned 10px from the card's top-right corner */
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
+
+.drawer {
+    display: none;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #362307;
+    color: #eedbb8;
+    border-right: 4px solid #eedbb8;
+    padding: 24px 14px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+ 
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: #eedbb8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: #362307;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #eedbb8;
+}
+
+body {
+    background-color: #daa85a;
+    color: #362307;
+    font-family: 'Goudy Bookletter 1911', serif;
+    text-align: center;
+}
